@@ -40,9 +40,9 @@ The purpose of this project is to practice software testing fundamentals, includ
 
 The following documents contain the testing results and documentation:
 
-- [Test Cases](Documentation/Test-Cases.pdf)
-- [Test Summary](Documentation/Test-Summary.pdf)
-- [Bug Reports](Documentation/Bug-Reports.pdf)
+- [Test Cases](Documentation/Test%20Cases.pdf)
+- [Test Summary](Documentation/Test%20Summary.pdf)
+- [Bug Reports](Documentation/Bug%20Reports.pdf)
 
 ## Testing Evidence
 
